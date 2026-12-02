@@ -1,253 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Referrer-Policy" content="strict-origin-when-cross-origin" />
-    <title>Sharon Nir — Freelance Video Editor Portfolio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <style>
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.6;
-            padding: 0 20px;
-        }
-
-        main {
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .section-title {
-            font-size: 1.5rem;
-            margin-bottom: 25px;
-            border-left: 4px solid var(--accent);
-            padding-left: 12px;
-            font-weight: 600;
-        }
-
-        .portfolio-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
-            margin-bottom: 60px;
-        }
-
-        .video-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            overflow: hidden;
-            transition: transform 0.2s ease, border-color 0.2s ease;
-        }
-
-        .video-card:hover {
-            transform: translateY(-4px);
-            border-color: var(--accent);
-        }
-
-        .video-container {
-            position: relative;
-            width: 100%;
-            padding-bottom: 56.25%;
-            /* 16:9 Aspect Ratio */
-        }
-
-        .video-container iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            border: none;
-        }
-
-        .video-info {
-            padding: 18px;
-        }
-
-        .video-info h3 {
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-bottom: 6px;
-        }
-
-        .video-info p {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-
-        .contact-box {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 40px;
-            text-align: center;
-            margin-bottom: 60px;
-        }
-
-        .contact-box h2 {
-            font-size: 2rem;
-            margin-bottom: 15px;
-        }
-
-        .contact-box p {
-            color: var(--text-muted);
-            margin-bottom: 25px;
-            max-width: 500px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .btn-primary {
-            display: inline-block;
-            background-color: var(--accent);
-            color: white;
-            padding: 12px 28px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: opacity 0.2s;
-        }
-
-        .btn-primary:hover {
-            opacity: 0.9;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px 0 40px;
-            color: var(--text-muted);
-            font-size: 0.85rem;
-            border-top: 1px solid var(--border);
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharon Nir – YouTube Video Editor</title>
+<meta name="description" content="YouTube video editor specializing in retention-focused storytelling, pacing, motion graphics and sound design.">
+<meta property="og:title" content="Sharon Nir – YouTube Video Editor">
+<meta property="og:description" content="I edit videos people finish watching.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2316132e'/><rect x='18' y='30' width='40' height='16' rx='4' fill='%23ff5d73'/><rect x='42' y='54' width='40' height='16' rx='4' fill='%233dd6c6'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <header class="hero">
-        <div class="hero-content">
-            <span class="hire-badge">🔥 Available for Hire</span>
-            <h1>Hi, I'm <span class="highlight">Sharon Nir</span></h1>
-            <p class="subtitle">Freelance Video Editor specializing in high-retention YouTube content, fast pacing, and
-                engaging storytelling.</p>
 
-            <div class="badges">
-                <span class="badge">DaVinci Resolve</span>
-                <span class="badge">Blender</span>
-                <span class="badge">Substance 3D Painter</span>
-                <span class="badge">Photoshop</span>
-                <span class="badge">Affinity Suite</span>
-            </div>
-            <div class="hero-buttons">
-                <a href="#portfolio" class="btn primary">View My Work</a>
-                <a href="#contact" class="btn secondary">Let's Talk</a>
-            </div>
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><i></i><span class="js-name">Sharon Nir</span></a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">What I do</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#kind-words">Testimonials</a></li>
+    </ul>
+    <a href="#contact" class="btn primary nav-cta">Hire me</a>
+  </div>
+</nav>
+
+<main id="top">
+<header class="hero">
+  <div class="wrap">
+    <h1>I edit videos people finish watching.</h1>
+    <p class="sub">YouTube video editor for creators and brands. Tight pacing, clear stories, and edits that hold viewers from the first second to the last.</p>
+    <div class="cta">
+      <a href="#work" class="btn primary">Watch my work</a>
+      <a href="#contact" class="btn ghost">Start a project</a>
+    </div>
+
+    <div class="tl" aria-label="Decorative video editing timeline. Move your cursor across it to scrub.">
+      <div class="tl-top"><span>Rough_cut_v7.prproj</span><span class="tc" id="tc">00:00:00:00</span></div>
+      <div class="tl-body" id="tlBody">
+        <div class="tl-labels"><div>V2</div><div>V1</div><div>A1</div><div>A2</div></div>
+        <div>
+          <div class="track" id="t1"></div>
+          <div class="track" id="t2"></div>
+          <div class="track" id="t3"></div>
+          <div class="track" id="t4"></div>
         </div>
-    </header>
+        <div class="playhead" id="ph"></div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div><strong>5+ months</strong>editing for YouTube</div>
+<!--       <div><strong>50+</strong>videos delivered</div> -->
+      <div><strong>72 hrs</strong>typical turnaround</div>
+    </div>
+  </div>
+</header>
 
-    <main class="container" id="portfolio">
-        <h2 class="section-title">Featured Work</h2>
-        <p class="section-desc">Click to watch samples showcasing pacing, motion graphics, and narrative structure.</p>
-        <div class="portfolio-grid">
-            
-            <div class="video-card">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/JSOSP7VmeDY"
-                        title="YouTube Video Editor Showcase | Sharon Nir" frameborder="0"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-                <div class="video-info">
-                    <h3>YouTube Video Editor Showcase | Sharon Nir</h3>
-                    <span class="tag">Portfolio Showcase</span>
-                    <p>Green Screen Footage, Multi-style fast-cut montage, and Sound design</p>
-                </div>
-            </div>
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Selected work</h2>
+      <p class="lede">A mix of formats from long-form storytelling to Shorts. Click any video to watch it.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter videos"></div>
+    <div id="work-list"></div>
+  </div>
+</section>
 
-            <div class="video-card">
-                <div class="video-container">
-                    <iframe width="1864" height="836" src="https://www.youtube.com/embed/_IKKp5nImug" title="Duo Bosses Are the Absolute Worst..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-                <div class="video-info">
-                    <h3>Duo Bosses Are the Absolute Worst...</h3>
-                    <span class="tag">Gaming</span>
-                    <p>Long-form, Comedic, Fast-Paced Editing, and Sound Design</p>
-                </div>
-            </div>
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What I do</h2>
+      <p class="lede">Everything between raw footage and the publish button.</p>
+    </div>
+    <div class="svc">
+      <article style="--c:var(--coral)"><h3>Story and pacing</h3><p>I find the story in hours of footage, build a strong hook, and trim everything that doesn't earn its seconds.</p><ul><li>Hooks and intros</li><li>Retention editing</li><li>Jump cuts</li><li>Long-form structure</li></ul></article>
+      <article style="--c:var(--teal)"><h3>Motion graphics</h3><p>Clean titles, callouts, lower thirds and animated explainers that clarify the message without distracting from it.</p><ul><li>Animated titles</li><li>Captions</li><li>Charts and maps</li><li>Channel branding</li></ul></article>
+      <article style="--c:var(--amber)"><h3>Sound and color</h3><p>Dialogue cleanup, music, sound effects and a consistent grade so your videos look and sound professional.</p><ul><li>Audio cleanup</li><li>Sound design</li><li>Color grading</li><li>Music selection</li></ul></article>
+      <article style="--c:var(--peri)"><h3>Shorts and repurposing</h3><p>Turn one long video into a week of vertical clips, with captions and framing built for Shorts, Reels and TikTok.</p><ul><li>Shorts</li><li>Reframing</li><li>Thumbnails</li><li>Content batches</li></ul></article>
+    </div>
 
-            <div class="video-card">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/bJ7yANBazHo" title="How To Die In Dark Souls" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-                <div class="video-info">
-                    <h3>How To Die In Dark Souls</h3>
-                    <span class="tag">Gaming</span>
-                    <p>Long-form, Comedic, Fast-Paced Editing, and Sound Design</p>
-                </div>
-            </div>
+    <div class="process">
+      <div><b></b><h4>Brief</h4><p>We align on goals, audience and style references.</p></div>
+      <div><b></b><h4>Rough cut</h4><p>Story, pacing and structure, delivered in about 72 hours.</p></div>
+      <div><b></b><h4>Polish</h4><p>Graphics, sound and color after your notes.</p></div>
+      <div><b></b><h4>Deliver</h4><p>Final exports, captions and project files, ready to upload.</p></div>
+    </div>
+  </div>
+</section>
 
-            <div class="video-card">
-                <div class="video-container">
-                    <iframe width="1864" height="836" src="https://www.youtube.com/embed/qhTfVXhnx3Q" title="Alaska | Educational" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-                <div class="video-info">
-                    <h3>Alaska | Educational</h3>
-                    <span class="tag">Educational</span>
-                    <p>Fact-based narrative, sound design, color grading, and fast-pace edits</p>
-                </div>
-            </div>
+<section id="about">
+  <div class="wrap about">
+    <div class="portrait"><span>AR</span><img src="PFP.jpg" alt="Profile Photo"></div>
+    <div>
+      <h2>Hi, I'm Sharon.</h2>
+      <p>I'm a video editor who started by cutting gaming clips and now helps creators turn raw footage into videos with real audience retention.</p>
+      <p>I care about the small decisions viewers never notice: the half-second pause before a punchline, a sound effect that lands on the cut, a graphic that appears exactly when you need it. I work closely with creators, send clear updates, and hit deadlines.</p>
+      <div class="tools"><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span><span>Photoshop</span><span>Blender</span></div>
+    </div>
+  </div>
+</section>
 
-            <div class="video-card">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/cItyUq-DZTc"
-                        title="I Made a iPhone 18 Ad | Blender" frameborder="0"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-                <div class="video-info">
-                    <h3>I Made a iPhone 18 Ad | Blender</h3>
-                    <span class="tag">3D Motion Design & Editing</span>
-                    <p>3D Product Modeling and Rendering, Smooth Transitions, and Animation</p>
-                </div>
-            </div>
+<section id="kind-words">
+  <div class="wrap">
+    <div class="sec-head"><h2>Kind words</h2></div>
+    <div class="marquee" id="marquee"><div class="mq-track" id="mq"></div></div>
+    <button class="x mq-ctl" id="mqPause" aria-pressed="false">Pause</button>
+  </div>
+</section>
 
-            <div class="video-card">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/_S9g16jQdyY" title="Lutnick&#39;s Whistleblower Died..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-                <div class="video-info">
-                    <h3>Lutnick's Whistleblower Died...</h3>
-                    <span class="tag">Commentary Essay</span>
-                    <p>Fact-based narrative, source integration, news clips curation, and personal analysis</p>
-                </div>
-            </div>
-        </div>
-        <div id="contact" class="contact-box">
-            <h2>Let's Elevate Your Channel</h2>
-            <p>I'm currently taking on new clients. Drop me an email or message me on Twitter/Discord to discuss your
-                next video.</p>
-            <div class="contact-links">
-                <a href="mailto:snir.zero@proton.me" class="contact-btn"><i class="fa-solid fa-envelope"></i> Email
-                    Me</a>
-                <a href="https://x.com/SilverSylphYT" target="_blank" class="contact-btn"><i
-                        class="fa-brands fa-twitter"></i> Twitter / X</a>
-                <a href="https://discord.com/users/silversylphyt" target="_blank" class="contact-btn"><i
-                        class="fa-brands fa-discord"></i> Discord: @silversylphyt</a>
-            </div>
-        </div>
-    </main>
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Have a project in mind?</h2>
+      <p class="lede">This form is for project and hiring inquiries. Tell me about your channel and what you need, and I'll reply within one business day.</p>
+      <a class="mail" id="mailLink" href="#">hello@yourdomain.com</a>
+    </div>
+    <form id="form">
+      <div class="row">
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label>Project type
+        <select name="type"><option>Long-form YouTube videos</option><option>Shorts and clips</option><option>Motion graphics</option><option>Ongoing monthly editing</option><option>Something else</option></select>
+      </label>
+      <label>Tell me about it<textarea name="msg" required placeholder="Your channel, video length, how many videos, deadlines..."></textarea></label>
+      <button class="btn primary" type="submit">Send inquiry</button>
+      <p class="note" id="note">This opens your email app with the message ready to send straight to my inbox.</p>
+    </form>
+  </div>
+</section>
+</main>
 
-    <footer>
-        <p>&copy; 2026 Sharon Nir. Silver Sylph</p>
-    </footer>
+<footer>
+  <div class="ruler" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <a href="#top" class="logo"><i></i><span class="js-name">Sharon Nir</span></a>
+        <p>YouTube video editor for creators and brands. Stories that keep people watching.</p>
+        <div class="f-status"><i></i>Taking on new projects</div>
+      </div>
+      <div class="f-social">
+        <h4>Find me online</h4>
+        <div class="soc" id="soc"></div>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="yr"></span> <span class="js-name">Sharon Nir</span>. All rights reserved.</span>
+      <div class="f-links"><a href="#work">Work</a><a href="#services">What I do</a><a href="#about">About</a><a href="#kind-words">Testimonials</a><a href="#contact">Contact</a><a href="#top">Back to top</a></div>
+    </div>
+  </div>
+</footer>
 
+<dialog id="dlg" aria-label="Video player">
+  <div class="vid" id="vid"></div>
+  <div class="dlg-foot"><h3 id="dlgTitle"></h3><div class="acts"><a class="x" id="dlgLink" target="_blank" rel="noopener" hidden>Open original</a><button class="x" id="close">Close</button></div></div>
+</dialog>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
 </body>
-
 </html>
