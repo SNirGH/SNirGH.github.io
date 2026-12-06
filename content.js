@@ -72,6 +72,7 @@ window.SITE = {
     // ---- Short-form (use /shorts/ links, or add vertical: true) ----
     { title: "Day in the Life: Chef Edition", url: "https://www.tiktok.com/@luckyayce/video/7709306343240322317", vertical: true, result: "Most Popular Short", duration: "1:23" },
     { title: "Hairless Cat, Sensitive Tummy?", url: "https://www.instagram.com/reel/Df75CFKTgTx", vertical: true, result: "", duration: "0:54" },
+    { title: "What a way to go out...", url: "https://youtube.com/shorts/5iAXF9qMeXY", vertical: true, result: "", duration: "0:17" },
     // ---- Motion graphics ----
   ],
 
