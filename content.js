@@ -68,6 +68,7 @@ window.SITE = {
     { title: "How To Die In Dark Souls", url: "https://youtu.be/bJ7yANBazHo", result: "", note: "Gaming Content with SFX, Pacing, Motion Graphics, and Music", duration: "18:42" },
     { title: "I Made a iPhone 18 Ad | Blender", url: "https://youtu.be/cItyUq-DZTc", result: "", note: "Apple-Style Ad Made in Blender", duration: "0:27" },
     { title: "Alaska | Educational", url: "https://youtu.be/qhTfVXhnx3Q", result: "", note: "Educational Content with Sound Design, Pacing, Smooth Cuts, and Music", duration: "1:09" },
+    { title: "Color Grade Example | Portfolio Piece", url: "https://youtu.be/mJp_N3kdY3I", result: "", note: "Color Grading, Audio Normalization", duration: "1:53" },
 
     // ---- Short-form (use /shorts/ links, or add vertical: true) ----
     { title: "Day in the Life: Chef Edition", url: "https://www.tiktok.com/@luckyayce/video/7709306343240322317", vertical: true, result: "Most Popular Short", duration: "1:23" },
