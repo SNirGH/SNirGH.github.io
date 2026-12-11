@@ -69,6 +69,8 @@ window.SITE = {
     { title: "I Made a iPhone 18 Ad | Blender", url: "https://youtu.be/cItyUq-DZTc", result: "", note: "Apple-Style Ad Made in Blender", duration: "0:27" },
     { title: "Alaska | Educational", url: "https://youtu.be/qhTfVXhnx3Q", result: "", note: "Educational Content with Sound Design, Pacing, Smooth Cuts, and Music", duration: "1:09" },
     { title: "Color Grade Example | Portfolio Piece", url: "https://youtu.be/mJp_N3kdY3I", result: "", note: "Color Grading, Audio Normalization", duration: "1:53" },
+    { title: "Extreme Biking Interview", url: "https://youtu.be/Bovf71yyKMU", result: "", note: "Interview, Pacing, B-Roll, Audio Normalization, and Music", duration: "2:01" },
+    { title: "Parkour", url: "https://youtu.be/eot6se6NWxw", result: "", note: "High-Energy, Music", duration: "1:20" },
 
     // ---- Short-form (use /shorts/ links, or add vertical: true) ----
     { title: "Day in the Life: Chef Edition", url: "https://www.tiktok.com/@luckyayce/video/7709306343240322317", vertical: true, result: "Most Popular Short", duration: "1:23" },
