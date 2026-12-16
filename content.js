@@ -80,7 +80,7 @@ window.SITE = {
   ],
 
   testimonials: [
-    { quote: "Future Testimonial", name: "Future Client", role: "Future Role" },
+    { quote: "Your edit became my highest-viewed TikTok clip out of my entire profile", name: "Lucky Ayce", role: "Video Editor" },
     { quote: "Future Testimonial", name: "Future Client", role: "Future Role" },
     // { quote: "Your next testimonial here.", name: "Name", role: "Channel or company" },
   ]
